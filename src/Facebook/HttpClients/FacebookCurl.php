@@ -124,6 +124,6 @@ class FacebookCurl
      */
     public function close()
     {
-        curl_close($this->curl);
+        // nothing to do since PHP 8.0: the handle is an object
     }
 }
